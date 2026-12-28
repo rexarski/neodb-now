@@ -1,0 +1,10 @@
+{
+  "id": "neodb-now",
+  "name": "NeoDB Now",
+  "version": "0.1.0",
+  "minAppVersion": "1.7.2",
+  "description": "Show what you are reading, watching, listening to and playing on NeoDB in a code block.",
+  "author": "rexarski",
+  "authorUrl": "https://github.com/rexarski",
+  "isDesktopOnly": false
+}
